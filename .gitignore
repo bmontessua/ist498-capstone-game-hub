@@ -6,3 +6,4 @@ discourse/shared/
 # Caddy runtime certs & state
 caddy/data/
 caddy/config/
+playmore/src/
