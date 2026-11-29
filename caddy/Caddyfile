@@ -11,6 +11,10 @@ play.bryanmontes.com {
     reverse_proxy playmore:8080
 }
 
-# forum.yourdomain.com {
-#     reverse_proxy discourse:80
-# }
+forum.bryanmontes.com {
+    request_body {
+        max_size 500MB
+    }
+
+    reverse_proxy app:80
+}

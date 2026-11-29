@@ -7,3 +7,6 @@ discourse/shared/
 caddy/data/
 caddy/config/
 playmore/src/
+
+# Discourse runtime checkout & containers
+discourse/
