@@ -1,0 +1,9 @@
+services:
+  playmore:
+    image: ghcr.io/yusufkaraaslan/play-more:latest
+    container_name: playmore
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./data:/app/data
