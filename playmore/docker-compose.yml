@@ -3,7 +3,6 @@ services:
     build: ./src
     container_name: playmore
     restart: unless-stopped
-    read_only: true
     tmpfs:
       - /tmp
     cap_drop:
