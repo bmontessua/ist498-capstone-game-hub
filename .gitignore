@@ -2,3 +2,7 @@
 **/.env
 playmore/data/
 discourse/shared/
+
+# Caddy runtime certs & state
+caddy/data/
+caddy/config/

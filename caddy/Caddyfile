@@ -1,0 +1,16 @@
+play.bryanmontes.com {
+    request_body {
+        max_size 2GB
+    }
+
+    header {
+        Cross-Origin-Opener-Policy "same-origin"
+        Cross-Origin-Embedder-Policy "require-corp"
+    }
+
+    reverse_proxy playmore:8080
+}
+
+# forum.yourdomain.com {
+#     reverse_proxy discourse:80
+# }
