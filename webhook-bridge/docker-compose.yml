@@ -1,0 +1,17 @@
+services:
+  webhook-bridge:
+    image: python:3.12-alpine
+    container_name: webhook-bridge
+    restart: unless-stopped
+    working_dir: /app
+    command: python3 /app/bridge.py
+    env_file:
+      - .env
+    volumes:
+      - ./bridge.py:/app/bridge.py:ro
+    networks:
+      - web_proxy
+
+networks:
+  web_proxy:
+    external: true

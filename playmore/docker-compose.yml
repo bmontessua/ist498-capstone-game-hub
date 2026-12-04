@@ -2,6 +2,8 @@ services:
   playmore:
     build: ./src
     container_name: playmore
+    env_file:
+      - .env
     restart: unless-stopped
     tmpfs:
       - /tmp

@@ -5,10 +5,17 @@ play.bryanmontes.com {
 
     header {
         Cross-Origin-Opener-Policy "same-origin"
-        Cross-Origin-Embedder-Policy "require-corp"
+        Cross-Origin-Embedder-Policy "credentialless"
+        Cross-Origin-Resource-Policy "cross-origin"
     }
 
-    reverse_proxy playmore:8080
+    handle /webhooks/discourse {
+        reverse_proxy webhook-bridge:9000
+    }
+
+    handle {
+        reverse_proxy playmore:8080
+    }
 }
 
 forum.bryanmontes.com {
