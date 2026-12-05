@@ -209,6 +209,9 @@
         <mxCell id="2b_VuAXDIyjbbrBab-ec-33" parent="2b_VuAXDIyjbbrBab-ec-44" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;b&gt;Python Bot&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Automatic Forum Posts for New Games&lt;/div&gt;" vertex="1">
           <mxGeometry height="70" width="70" x="244.99999999999997" y="3" as="geometry" />
         </mxCell>
+        <mxCell id="2b_VuAXDIyjbbrBab-ec-72" parent="2b_VuAXDIyjbbrBab-ec-44" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;HTTP&lt;/div&gt;&lt;div&gt;POST&lt;/div&gt;" vertex="1">
+          <mxGeometry height="33.5" width="39" x="144" as="geometry" />
+        </mxCell>
         <mxCell id="2b_VuAXDIyjbbrBab-ec-52" edge="1" parent="1" source="2b_VuAXDIyjbbrBab-ec-15" style="edgeStyle=orthogonalEdgeStyle;shape=filledEdge;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#FF0000;" target="2b_VuAXDIyjbbrBab-ec-34">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
@@ -260,6 +263,9 @@
         </mxCell>
         <mxCell id="2b_VuAXDIyjbbrBab-ec-70" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;play.bryanmontes.com&lt;/div&gt;&lt;div&gt;forum.bryanmontes.com&lt;/div&gt;" vertex="1">
           <mxGeometry height="30" width="133" x="195.46" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="2b_VuAXDIyjbbrBab-ec-71" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;REST&lt;/div&gt;&lt;div&gt;API&lt;/div&gt;" vertex="1">
+          <mxGeometry height="26.5" width="36" x="525" y="319" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
