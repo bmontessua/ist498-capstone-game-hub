@@ -4,9 +4,6 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="6hTOpX8jtJYcG3ZyGEiT-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#E5E6E4;strokeColor=#0F2044;strokeWidth=2;" value="" vertex="1">
-          <mxGeometry height="160" width="900" x="165" y="330" as="geometry" />
-        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
