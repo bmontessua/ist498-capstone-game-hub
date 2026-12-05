@@ -207,12 +207,22 @@
         <mxCell id="2b_VuAXDIyjbbrBab-ec-52" edge="1" parent="1" source="2b_VuAXDIyjbbrBab-ec-15" style="edgeStyle=orthogonalEdgeStyle;shape=filledEdge;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#FF0000;" target="2b_VuAXDIyjbbrBab-ec-34">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="2b_VuAXDIyjbbrBab-ec-67" connectable="0" parent="2b_VuAXDIyjbbrBab-ec-52" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="SMTP Request" vertex="1">
+          <mxGeometry relative="1" x="-0.1814" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="2b_VuAXDIyjbbrBab-ec-53" edge="1" parent="1" source="2b_VuAXDIyjbbrBab-ec-17" style="edgeStyle=orthogonalEdgeStyle;shape=filledEdge;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#FF0000;" target="2b_VuAXDIyjbbrBab-ec-34">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="2b_VuAXDIyjbbrBab-ec-56" connectable="0" parent="2b_VuAXDIyjbbrBab-ec-53" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="wg0" vertex="1">
           <mxGeometry relative="1" x="0.8643" y="-2" as="geometry">
             <mxPoint x="14" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2b_VuAXDIyjbbrBab-ec-68" connectable="0" parent="2b_VuAXDIyjbbrBab-ec-53" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="SMTP Request" vertex="1">
+          <mxGeometry relative="1" x="-0.0226" y="3" as="geometry">
+            <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="2b_VuAXDIyjbbrBab-ec-57" edge="1" parent="1" source="2b_VuAXDIyjbbrBab-ec-34" style="edgeStyle=orthogonalEdgeStyle;shape=filledEdge;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.422;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;strokeColor=#FF0000;" target="2b_VuAXDIyjbbrBab-ec-36">
@@ -232,7 +242,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="2b_VuAXDIyjbbrBab-ec-62" connectable="0" parent="2b_VuAXDIyjbbrBab-ec-61" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;rotation=0;" value="&lt;div&gt;Email&lt;/div&gt;&lt;div&gt;Auth and Registration&lt;/div&gt;" vertex="1">
+        <mxCell id="2b_VuAXDIyjbbrBab-ec-62" connectable="0" parent="2b_VuAXDIyjbbrBab-ec-61" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;rotation=0;" value="&lt;div&gt;Email (SMTP)&lt;/div&gt;&lt;div&gt;Auth and Registration&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.5827" y="1" as="geometry">
             <mxPoint x="-83" y="-380" as="offset" />
           </mxGeometry>
