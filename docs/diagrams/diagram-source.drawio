@@ -28,7 +28,7 @@
         <mxCell id="6hTOpX8jtJYcG3ZyGEiT-14" parent="6hTOpX8jtJYcG3ZyGEiT-13" style="align=left;strokeColor=none;fillColor=#CCFFFF;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+Attribute1&#xa;+Attribute2&#xa;+Attribute3" vertex="1">
           <mxGeometry height="160" width="240" y="50" as="geometry" />
         </mxCell>
-        <mxCell id="6hTOpX8jtJYcG3ZyGEiT-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#0F2044;strokeWidth=2;" value="" vertex="1">
+        <mxCell id="6hTOpX8jtJYcG3ZyGEiT-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#E5E6E4;strokeColor=#0F2044;strokeWidth=2;" value="" vertex="1">
           <mxGeometry height="190" width="1080" x="80" y="330" as="geometry" />
         </mxCell>
         <mxCell id="6hTOpX8jtJYcG3ZyGEiT-18" edge="1" parent="1" source="6hTOpX8jtJYcG3ZyGEiT-2" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="6hTOpX8jtJYcG3ZyGEiT-10" value="">
