@@ -168,6 +168,11 @@
         <mxCell id="2b_VuAXDIyjbbrBab-ec-43" edge="1" parent="1" source="2b_VuAXDIyjbbrBab-ec-2" style="edgeStyle=orthogonalEdgeStyle;shape=filledEdge;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.995;exitY=0.63;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;strokeWidth=2;" target="2b_VuAXDIyjbbrBab-ec-20">
           <mxGeometry relative="1" x="0.0008" as="geometry" />
         </mxCell>
+        <mxCell id="2b_VuAXDIyjbbrBab-ec-69" connectable="0" parent="2b_VuAXDIyjbbrBab-ec-43" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="HTTPS" vertex="1">
+          <mxGeometry relative="1" x="-0.5157" as="geometry">
+            <mxPoint x="112" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="2b_VuAXDIyjbbrBab-ec-44" connectable="0" parent="1" style="group" value="" vertex="1">
           <mxGeometry height="76" width="510" x="195" y="312" as="geometry" />
         </mxCell>
@@ -252,6 +257,9 @@
             <mxPoint x="805" y="34.78" as="sourcePoint" />
             <mxPoint x="879.62" y="19.78" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="2b_VuAXDIyjbbrBab-ec-70" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;play.bryanmontes.com&lt;/div&gt;&lt;div&gt;forum.bryanmontes.com&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="133" x="195.46" y="34" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
