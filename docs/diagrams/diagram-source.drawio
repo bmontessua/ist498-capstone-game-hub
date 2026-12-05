@@ -141,6 +141,12 @@
         <mxCell id="2b_VuAXDIyjbbrBab-ec-30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;font face=&quot;Sans-Serif&quot;&gt;&lt;b&gt;&lt;u&gt;Gboro Gaming&lt;/u&gt;&lt;/b&gt;&lt;br&gt;Community Hub&lt;/font&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="33.5" width="140" x="565" y="374" as="geometry" />
         </mxCell>
+        <mxCell id="2b_VuAXDIyjbbrBab-ec-32" parent="1" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyBmaWxsPSIjMDAwMDAwIiB3aWR0aD0iODAwLjAwMDAyOTgwMjMyMjQiIGhlaWdodD0iODAwIiB2aWV3Qm94PSItMC4wMDAwMjM4NDE4NTc5MTAxNTYyNSAtNjQgNjQwLjAwMDAyMzg0MTg1NzkgNjQwIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik0zMiwyMjRINjRWNDE2SDMyQTMxLjk2MTY2LDMxLjk2MTY2LDAsMCwxLDAsMzg0VjI1NkEzMS45NjE2NiwzMS45NjE2NiwwLDAsMSwzMiwyMjRabTUxMi00OFY0NDhhNjQuMDYzMjgsNjQuMDYzMjgsMCwwLDEtNjQsNjRIMTYwYTY0LjA2MzI4LDY0LjA2MzI4LDAsMCwxLTY0LTY0VjE3NmE3OS45NzQsNzkuOTc0LDAsMCwxLDgwLTgwSDI4OFYzMmEzMiwzMiwwLDAsMSw2NCwwVjk2SDQ2NEE3OS45NzQsNzkuOTc0LDAsMCwxLDU0NCwxNzZaTTI2NCwyNTZhNDAsNDAsMCwxLDAtNDAsNDBBMzkuOTk3LDM5Ljk5NywwLDAsMCwyNjQsMjU2Wm0tOCwxMjhIMTkydjMyaDY0Wm05NiwwSDI4OHYzMmg2NFpNNDU2LDI1NmE0MCw0MCwwLDEsMC00MCw0MEEzOS45OTcsMzkuOTk3LDAsMCwwLDQ1NiwyNTZabS04LDEyOEgzODR2MzJoNjRaTTY0MCwyNTZWMzg0YTMxLjk2MTY2LDMxLjk2MTY2LDAsMCwxLTMyLDMySDU3NlYyMjRoMzJBMzEuOTYxNjYsMzEuOTYxNjYsMCwwLDEsNjQwLDI1NloiLz48L3N2Zz4=;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="33.5" width="33.5" x="386.5" y="395.25" as="geometry" />
+        </mxCell>
+        <mxCell id="2b_VuAXDIyjbbrBab-ec-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;b&gt;&lt;u&gt;Python Bot&lt;/u&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Automatic Forum Posts for New Games&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="70" x="440" y="377" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
