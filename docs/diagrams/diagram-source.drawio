@@ -242,17 +242,18 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="2b_VuAXDIyjbbrBab-ec-61" edge="1" parent="1" source="2b_VuAXDIyjbbrBab-ec-37" style="edgeStyle=orthogonalEdgeStyle;shape=filledEdge;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.995;entryY=0.63;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;strokeColor=#FF0000;" target="2b_VuAXDIyjbbrBab-ec-2">
-          <mxGeometry relative="1" x="0.1409" as="geometry">
+          <mxGeometry relative="1" x="0.141" as="geometry">
             <Array as="points">
+              <mxPoint x="657.9" y="614.8" />
               <mxPoint x="886.1" y="614.8" />
               <mxPoint x="886.1" y="14.2" />
-              <mxPoint x="150.2" y="14.2" />
+              <mxPoint x="66.8" y="14.2" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="2b_VuAXDIyjbbrBab-ec-62" connectable="0" parent="2b_VuAXDIyjbbrBab-ec-61" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;rotation=0;" value="&lt;div&gt;Email (SMTP)&lt;/div&gt;&lt;div&gt;Auth and Registration&lt;/div&gt;" vertex="1">
-          <mxGeometry relative="1" x="-0.5827" y="1" as="geometry">
-            <mxPoint x="-83" y="-380" as="offset" />
+          <mxGeometry relative="1" x="-0.5832" y="1" as="geometry">
+            <mxPoint x="-90" y="-445" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="2b_VuAXDIyjbbrBab-ec-66" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
